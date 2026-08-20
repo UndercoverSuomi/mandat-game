@@ -1,0 +1,19 @@
+{
+  "name": "MANDAT – Bundesrepublik",
+  "short_name": "MANDAT",
+  "description": "Politische Strategiesimulation von der Parteigründung bis zur Regierungsbildung.",
+  "lang": "de-DE",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#091d2a",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
