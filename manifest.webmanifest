@@ -1,7 +1,7 @@
 {
-  "name": "MANDAT – Bundesrepublik",
+  "name": "MANDAT – Verantwortung",
   "short_name": "MANDAT",
-  "description": "Politische Strategiesimulation von der Parteigründung bis zur Regierungsbildung.",
+  "description": "Politische Strategiesimulation mit Wahlkampf und 16 Quartalen Regierung oder Opposition.",
   "lang": "de-DE",
   "start_url": ".",
   "scope": ".",
